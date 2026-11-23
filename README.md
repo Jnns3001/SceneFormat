@@ -4,7 +4,7 @@ Code-Owner: Jannis Mayer
 
 # Szenen-Austauschformat – Spezifikation Version 1
 
-**Status:** Entwurf vom 2026-11-16, herausgegeben von der Gruppe Rusttracer.
+**Status:** 2026-11-18, Format wurde vom Standartisierungsausschuss beschlossen. Herausgegeben von der Gruppe Rusttracer.
 Rückmeldungen der anderen Gruppen fließen in diese Spezifikation ein.
 
 ## 1. Zweck und Umfang
